@@ -4,41 +4,33 @@ public class ERyder {
     private boolean isAvailable;
     private double kmDriven;
 
-    public ERyder() {
-        this.bikeID = "NoID";
-        this.batteryLevel = 0;
-        this.isAvailable = false;
-        this.kmDriven = 0.0;
-    }
+    public ERyder() {}
     
-
-
-
     public ERyder(String bikeID, int batteryLevel, boolean isAvailable, double kmDriven) {
-    this.bikeID = bikeID;
-    this.setBatterylevel(batteryLevel);
-    this.isAvailable = isAvailable;
-    this.kmDriven = kmDriven;
+        this.bikeID = bikeID;
+        this.batteryLevel = batteryLevel;
+        this.isAvailable = isAvailable;
+        this.kmDriven = kmDriven;
 }
 
     public void ride() {
-    if (this.batteryLevel > 0 && this.isAvailable) {
-        System.out.println("The bike is available.");
-    } else {
-        System.out.println("The bike is not available.");
-    }
-        
+        if (batteryLevel > 0 && isAvailable) {
+            System.out.println("The bike is available.");
+        } else {
+            System.out.println("The bike is not available.");
+        }
+        System.out.println("\n");
     } 
 
 
     public void printBikeDetails() {
         System.out.println("===== Bike Details =====");
-        System.out.println("Bike ID: " + this.bikeID);
-        System.out.println("Battery Level: " + this.batteryLevel + "%");
-        System.out.println("Is Available: " + this.isAvailable);
-        System.out.println("Total KM Driven: " + this.kmDriven + " km");
+        System.out.println("Bike ID: " + bikeID);
+        System.out.println("Battery Level: " + batteryLevel + "%");
+        System.out.println("Is Available: " + isAvailable);
+        System.out.println("Total KM Driven: " + kmDriven + " km");
         System.out.println("========================");
-        System.out.println();
+        System.out.println("\n");
     }
 
 
@@ -62,19 +54,19 @@ public class ERyder {
 
 
 
-    public boolean isAvailable() {
+    public boolean getIsAvailable() {
         return isAvailable;
     }
     public void setAvailable(boolean isAvailable) {
         this.isAvailable = isAvailable;
-    }   
+    }
 
     public double getKmDriven() {
         return kmDriven;
     }
     public void setKmDriven(double kmDriven) {
         this.kmDriven = kmDriven;
-    }   
+    }
 }
 
 
