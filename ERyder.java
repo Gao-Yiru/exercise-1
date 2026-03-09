@@ -11,7 +11,7 @@ public class ERyder {
         this.batteryLevel = batteryLevel;
         this.isAvailable = isAvailable;
         this.kmDriven = kmDriven;
-}
+    }
 
     public void ride() {
         if (batteryLevel > 0 && isAvailable) {
